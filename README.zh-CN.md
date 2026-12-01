@@ -74,7 +74,7 @@ PlayMark 为独立应用，与展示的赛事、球队及数据提供方没有�
 
 | NBA 比分 | 我的关注 |
 | --- | --- |
-| ![NBA 比分](follow-en.png) | ![我的关注](matches-en.png) |
+| ![NBA 比分](follow-en.png) | ![我的关注](following-en.png) |
 
 
 ### 比分小窗
@@ -82,5 +82,6 @@ PlayMark 为独立应用，与展示的赛事、球队及数据提供方没有�
 ![PlayMark 比分小窗](score-window-en.png)
 
 置顶查看比分、节次和比赛时间。
+
 
 

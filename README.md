@@ -14,7 +14,7 @@ Follow your teams across competitions, or browse one competition at a time. Scre
 
 | NBA scores | Follow your teams |
 | --- | --- |
-| ![NBA scores](follow-en.png) | ![Followed-team fixtures](matches-en.png) |
+| ![NBA scores](follow-en.png) | ![Followed-team fixtures](following-en.png) |
 
 ### Live-score window
 
@@ -81,6 +81,7 @@ Remove email addresses and other personal information from screenshots. Never po
 This repository provides product information, downloads and issue tracking. The PlayMark application source code is not published here.
 
 PlayMark is an independent application and is not affiliated with the leagues, teams or data providers shown in the app. Third-party components retain their respective licenses; attribution is included with the installer.
+
 
 
 
