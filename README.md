@@ -1,4 +1,4 @@
-# PlayMark / 牌面
+# PlayMark / 牌面 — Sports scores, fixtures & match alerts
 
 Football and basketball schedules, match alerts and a small live-score window for Windows.
 
@@ -81,6 +81,7 @@ Remove email addresses and other personal information from screenshots. Never po
 This repository provides product information, downloads and issue tracking. The PlayMark application source code is not published here.
 
 PlayMark is an independent application and is not affiliated with the leagues, teams or data providers shown in the app. Third-party components retain their respective licenses; attribution is included with the installer.
+
 
 
 
