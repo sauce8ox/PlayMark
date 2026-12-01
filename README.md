@@ -4,9 +4,17 @@ Football and basketball schedules, match alerts and a small live-score window fo
 
 [Download for Windows](DOWNLOAD.md) · [Release notes](RELEASE_NOTES.md) · [简体中文](README.zh-CN.md)
 
-**Public download is being prepared.** This page introduces PlayMark; no Windows installer has been published in this repository yet.
+**Windows preview: [Download PlayMark 0.2.0](https://github.com/sauce8ox/PlayMark/releases/tag/v0.2.0).**
 
 Follow your teams, get an alert five minutes before kick-off, and keep a score window on your desktop while you do something else.
+
+## Screenshots
+
+Follow your teams across competitions, or browse one competition at a time. Screenshots show the English interface; match data and availability change over time.
+
+| Follow your teams | Browse matches |
+| --- | --- |
+| ![Followed-team fixtures](follow-en.png) | ![Competition fixtures and results](matches-en.png) |
 
 ## What you can do
 
@@ -67,3 +75,4 @@ Remove email addresses and other personal information from screenshots. Never po
 This repository provides product information, downloads and issue tracking. The PlayMark application source code is not published here.
 
 PlayMark is an independent application and is not affiliated with the leagues, teams or data providers shown in the app. Third-party components retain their respective licenses; attribution is included with the installer.
+

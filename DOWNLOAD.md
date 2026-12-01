@@ -2,7 +2,7 @@
 
 [简体中文](#简体中文) · [Back to overview](README.md)
 
-**Download not available yet.** The installer is being prepared for public release. The steps below describe how to install it once a release is published.
+**[Download Windows preview 0.2.0](https://github.com/sauce8ox/PlayMark/releases/tag/v0.2.0)** — choose PlayMark-Setup-0.2.0.exe under Assets.
 
 ## Install
 
@@ -30,7 +30,7 @@ Uninstall through Windows Settings. When asked whether to remove application dat
 
 ## 简体中文
 
-**暂未开放下载。** 安装包正在做公开发布前的准备，以下步骤适用于正式发布后的安装。
+**[下载 Windows 预览版 0.2.0](https://github.com/sauce8ox/PlayMark/releases/tag/v0.2.0)**，在 Assets 中选择 PlayMark-Setup-0.2.0.exe。
 
 1. 打开本仓库的 **Releases**，选择最新发布版本。
 2. 展开 **Assets**，下载 `PlayMark-Setup-<版本号>.exe`。
@@ -43,3 +43,4 @@ Uninstall through Windows Settings. When asked whether to remove application dat
 目前安装包尚未代码签名，Windows 或安全软件可能提示风险。请核对下载来源及随版本发布的 SHA-256 校验值，不要关闭安全防护。校验值一致只能确认文件与发布版本一致，不能替代数字签名或证明文件安全。
 
 覆盖安装新版会保留关注与设置。自动更新约每六小时检查一次，目前使用腾讯云 COS 更新服务，不仅依赖 GitHub 下载。卸载时若希望下次安装保留数据，请在清除数据的询问中选择“否”。
+
