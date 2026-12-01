@@ -1,0 +1,43 @@
+{
+  "name": "Feature request / 功能建议",
+  "description": "Suggest an improvement to PlayMark / 提出软件改进建议",
+  "title": "[Feature] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "English and 简体中文 are welcome. Issues are public. Do not include passwords, activation codes, email addresses, payment details, or unreviewed log files.\n\n可以使用中文或英文。反馈内容公开可见，请勿填写密码、激活码、邮箱、付款资料，或直接上传未经检查的日志。"
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "need",
+      "attributes": {
+        "label": "What would you like to do / 使用需求",
+        "description": "Describe what you are trying to do and what makes it difficult today. / 描述你想完成什么，以及目前不方便的地方。"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "proposal",
+      "attributes": {
+        "label": "Suggested change / 改进建议",
+        "description": "Explain how the change would help. / 说明希望怎么改，以及它能解决什么问题。"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "examples",
+      "attributes": {
+        "label": "Examples or alternatives / 示例或其他方案",
+        "description": "Optional. Add a description, link or screenshot with personal information removed. / 可选。可以补充描述、链接或已遮挡个人信息的截图。"
+      }
+    }
+  ]
+}
