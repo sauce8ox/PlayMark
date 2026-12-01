@@ -12,9 +12,9 @@ Follow your teams, get an alert five minutes before kick-off, and keep a score w
 
 Follow your teams across competitions, or browse one competition at a time. Screenshots show the English interface; match data and availability change over time.
 
-| NBA scores | Browse matches |
+| NBA scores | Follow your teams |
 | --- | --- |
-| ![NBA scores](follow-en.png) | ![Competition fixtures and results](matches-en.png) |
+| ![NBA scores](follow-en.png) | ![Followed-team fixtures](matches-en.png) |
 
 ### Live-score window
 
@@ -81,5 +81,6 @@ Remove email addresses and other personal information from screenshots. Never po
 This repository provides product information, downloads and issue tracking. The PlayMark application source code is not published here.
 
 PlayMark is an independent application and is not affiliated with the leagues, teams or data providers shown in the app. Third-party components retain their respective licenses; attribution is included with the installer.
+
 
 
